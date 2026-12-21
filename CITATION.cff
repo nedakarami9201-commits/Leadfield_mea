@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the manuscript and this repository."
+title: "Lead-field design of a bifunctional microelectrode array for whole-organoid electrophysiology: simulation code and figure data"
+authors:
+  - family-names: Karami
+    given-names: Neda
+    affiliation: "TU Wien, Vienna, Austria"
+    email: neda.karami@tuwien.ac.at
+version: 1.0.0
+date-released: 2026-12-21
+license: MIT
+repository-code: "https://github.com/nedakarami9201-commits/leadfield-mea"
